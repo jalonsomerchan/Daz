@@ -1,0 +1,30 @@
+{
+  "title": "El árbol madre",
+  "world": 0,
+  "arena": false,
+  "route": "frtusgcbdeufctsgbdlegtsfubrledfcgsbdteurbdrsgcutleulfastbrgc",
+  "legacySlots": [
+    7,
+    26,
+    48
+  ],
+  "bridges": [11, 44],
+  "junctions": [
+    [0, "D", 50],
+    [6, "V", 34],
+    [7, "L", 76],
+    [8, "B", 64],
+    [14, "A", 24],
+    [20, "U", 44],
+    [25, "U", 48],
+    [26, "R", 64],
+    [31, "D", 60],
+    [36, "B", 70],
+    [37, "D", 56],
+    [43, "V", 34],
+    [48, "L", 72],
+    [50, "U", 42],
+    [51, "B", 54],
+    [58, "A", 30]
+  ]
+}

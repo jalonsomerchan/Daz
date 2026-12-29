@@ -1,0 +1,30 @@
+{
+  "title": "Lago de fuego",
+  "world": 8,
+  "arena": false,
+  "route": "bgdftrsucefgbdtsucrlfsetgbudcrldgsfcubtreufgsdbrctglbdfustrc",
+  "legacySlots": [
+    4,
+    30,
+    49
+  ],
+  "bridges": [17, 47],
+  "junctions": [
+    [1, "D", 44],
+    [4, "R", 72],
+    [6, "V", 24],
+    [9, "B", 70],
+    [12, "U", 60],
+    [16, "D", 56],
+    [24, "U", 50],
+    [29, "A", 30],
+    [30, "L", 80],
+    [34, "U", 66],
+    [38, "B", 54],
+    [41, "D", 44],
+    [46, "V", 30],
+    [49, "R", 68],
+    [52, "B", 64],
+    [55, "A", 34]
+  ]
+}

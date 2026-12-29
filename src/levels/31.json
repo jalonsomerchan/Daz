@@ -1,0 +1,30 @@
+{
+  "title": "El oasis",
+  "world": 5,
+  "arena": false,
+  "route": "bgstrfucdegbsudfrtclgbteucdsrfgbletsucdrfgtsrbuldclgbsurtfdc",
+  "legacySlots": [
+    5,
+    26,
+    46
+  ],
+  "bridges": [18, 39],
+  "junctions": [
+    [1, "U", 60],
+    [5, "L", 72],
+    [6, "D", 56],
+    [10, "B", 70],
+    [12, "V", 30],
+    [16, "A", 34],
+    [24, "D", 66],
+    [26, "R", 80],
+    [29, "U", 44],
+    [34, "A", 34],
+    [37, "B", 54],
+    [41, "D", 60],
+    [46, "U", 56],
+    [47, "L", 68],
+    [53, "B", 64],
+    [55, "V", 34]
+  ]
+}

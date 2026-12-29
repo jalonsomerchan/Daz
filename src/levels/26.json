@@ -1,0 +1,30 @@
+{
+  "title": "Lago de cristal",
+  "world": 4,
+  "arena": false,
+  "route": "rdrbcsfugtrbdgsutfledrctlsbfugrdgelcstbufrldgscubtelrdtgrsbu",
+  "legacySlots": [
+    9,
+    22,
+    54
+  ],
+  "bridges": [17, 41],
+  "junctions": [
+    [0, "U", 56],
+    [4, "A", 34],
+    [9, "L", 80],
+    [10, "V", 24],
+    [11, "B", 64],
+    [19, "D", 66],
+    [22, "R", 68],
+    [23, "U", 44],
+    [27, "D", 48],
+    [33, "B", 70],
+    [36, "V", 30],
+    [40, "A", 34],
+    [49, "U", 50],
+    [53, "B", 54],
+    [54, "L", 76],
+    [56, "D", 42]
+  ]
+}

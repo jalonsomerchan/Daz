@@ -1,0 +1,30 @@
+{
+  "title": "Cumbre polar",
+  "world": 4,
+  "arena": false,
+  "route": "uufstgbdceuustfglcbddrsftubegldcguflsrtbufdrtgsceblrsutgbdfc",
+  "legacySlots": [
+    3,
+    24,
+    44
+  ],
+  "bridges": [14, 58],
+  "junctions": [
+    [0, "A", 24],
+    [3, "L", 76],
+    [6, "U", 44],
+    [8, "B", 54],
+    [14, "D", 48],
+    [20, "U", 60],
+    [24, "R", 64],
+    [25, "V", 30],
+    [31, "D", 50],
+    [35, "B", 64],
+    [37, "U", 42],
+    [43, "D", 66],
+    [44, "L", 72],
+    [50, "A", 34],
+    [51, "B", 70],
+    [58, "V", 24]
+  ]
+}

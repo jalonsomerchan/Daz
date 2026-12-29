@@ -1,0 +1,30 @@
+{
+  "title": "Dientes de sal",
+  "world": 1,
+  "arena": false,
+  "route": "csrdufgbelgbtsdruflcesugflcdbrdgcrtsubfegtslfcbrdutgducsfbrt",
+  "legacySlots": [
+    3,
+    30,
+    52
+  ],
+  "bridges": [18, 31],
+  "junctions": [
+    [1, "V", 34],
+    [3, "L", 68],
+    [5, "U", 50],
+    [8, "B", 70],
+    [13, "D", 42],
+    [18, "A", 34],
+    [22, "U", 44],
+    [30, "D", 48],
+    [31, "R", 76],
+    [33, "B", 54],
+    [35, "A", 34],
+    [42, "D", 56],
+    [45, "V", 30],
+    [51, "B", 64],
+    [52, "L", 64],
+    [57, "U", 42]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Ceniza",
+  "world": 8,
+  "arena": false,
+  "route": "drsgubtfcedrsfgubtcledrfsgctbulgsfctubdrfdrgbsutcelrdgsubtfc",
+  "legacySlots": [
+    3,
+    29,
+    48
+  ],
+  "bridges": [13, 42],
+  "junctions": [
+    [0, "V", 30],
+    [3, "L", 64],
+    [5, "D", 56],
+    [8, "B", 64],
+    [11, "A", 24],
+    [17, "U", 42],
+    [21, "D", 66],
+    [28, "V", 24],
+    [29, "R", 72],
+    [33, "U", 48],
+    [37, "B", 70],
+    [39, "A", 34],
+    [47, "U", 56],
+    [48, "L", 80],
+    [51, "B", 54],
+    [54, "D", 50]
+  ]
+}

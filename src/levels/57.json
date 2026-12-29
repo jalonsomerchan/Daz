@@ -1,0 +1,30 @@
+{
+  "title": "Guardia imperial",
+  "world": 9,
+  "arena": false,
+  "route": "fubctsgdrefucbtgsdrlefstgubcdrtflugbscrdeftcusbgrdlfutbcgsdr",
+  "legacySlots": [
+    3,
+    26,
+    44
+  ],
+  "bridges": [18, 47],
+  "junctions": [
+    [1, "U", 44],
+    [3, "L", 68],
+    [5, "D", 48],
+    [8, "B", 54],
+    [13, "A", 34],
+    [18, "D", 56],
+    [22, "V", 30],
+    [26, "R", 76],
+    [30, "U", 42],
+    [35, "A", 24],
+    [38, "B", 64],
+    [42, "V", 30],
+    [44, "L", 64],
+    [45, "D", 48],
+    [51, "B", 70],
+    [57, "U", 60]
+  ]
+}

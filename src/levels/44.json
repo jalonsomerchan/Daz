@@ -1,0 +1,30 @@
+{
+  "title": "Cámara láser",
+  "world": 7,
+  "arena": false,
+  "route": "tcefrbsugdtfcuegbsrdeclgtusbfdtecrfgsubldetfbusgrcelctefusgb",
+  "legacySlots": [
+    8,
+    26,
+    45
+  ],
+  "bridges": [11, 47],
+  "junctions": [
+    [0, "D", 48],
+    [4, "U", 60],
+    [8, "R", 80],
+    [9, "B", 64],
+    [10, "A", 24],
+    [19, "V", 30],
+    [23, "A", 34],
+    [26, "L", 68],
+    [27, "D", 66],
+    [34, "B", 70],
+    [36, "V", 30],
+    [40, "U", 48],
+    [45, "R", 76],
+    [49, "U", 60],
+    [52, "B", 54],
+    [56, "D", 56]
+  ]
+}

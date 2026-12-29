@@ -1,0 +1,30 @@
+{
+  "title": "Falla sísmica",
+  "world": 2,
+  "arena": false,
+  "route": "cfdtbrgsuetulbfgrscdflcurgbdteutrclfgbsdtlgcurfsedltfudcbsgt",
+  "legacySlots": [
+    9,
+    25,
+    46
+  ],
+  "bridges": [15, 32],
+  "junctions": [
+    [0, "V", 34],
+    [6, "D", 66],
+    [9, "L", 76],
+    [10, "B", 70],
+    [14, "U", 44],
+    [20, "D", 48],
+    [25, "A", 24],
+    [26, "R", 64],
+    [31, "V", 30],
+    [32, "B", 54],
+    [37, "D", 50],
+    [43, "U", 42],
+    [46, "L", 72],
+    [50, "U", 66],
+    [53, "B", 64],
+    [58, "A", 34]
+  ]
+}

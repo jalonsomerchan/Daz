@@ -1,0 +1,30 @@
+{
+  "title": "La caldera",
+  "world": 8,
+  "arena": false,
+  "route": "gctdfusrbegctfrubsdlfdtcgsbuerutgfscdrblsfgeutbrdclgdtcfusbr",
+  "legacySlots": [
+    6,
+    32,
+    51
+  ],
+  "bridges": [13, 49],
+  "junctions": [
+    [1, "V", 30],
+    [5, "D", 50],
+    [6, "R", 68],
+    [11, "B", 64],
+    [13, "D", 42],
+    [18, "A", 30],
+    [22, "U", 44],
+    [30, "A", 24],
+    [32, "L", 76],
+    [33, "B", 70],
+    [35, "U", 60],
+    [42, "V", 34],
+    [45, "D", 50],
+    [51, "R", 64],
+    [54, "B", 54],
+    [57, "U", 42]
+  ]
+}

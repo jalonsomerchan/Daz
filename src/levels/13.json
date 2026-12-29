@@ -1,0 +1,30 @@
+{
+  "title": "Vía muerta",
+  "world": 2,
+  "arena": false,
+  "route": "rrctdfubsgbrtclugdsftelrgcubfdbrtflcsgudertbrldcufelrrudtbcf",
+  "legacySlots": [
+    6,
+    22,
+    55
+  ],
+  "bridges": [22, 52],
+  "junctions": [
+    [1, "U", 50],
+    [6, "D", 42],
+    [7, "R", 72],
+    [11, "B", 70],
+    [12, "A", 30],
+    [16, "V", 34],
+    [22, "L", 80],
+    [24, "D", 48],
+    [29, "V", 30],
+    [34, "A", 34],
+    [36, "B", 54],
+    [41, "U", 50],
+    [46, "U", 42],
+    [54, "B", 64],
+    [55, "D", 66],
+    [56, "R", 68]
+  ]
+}

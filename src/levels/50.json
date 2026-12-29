@@ -1,0 +1,30 @@
+{
+  "title": "Bombas de lava",
+  "world": 8,
+  "arena": false,
+  "route": "sdfubgrctedfusltgrbcesfugdcbtrgdfrusltbecftgsbrudlldsfubtgcr",
+  "legacySlots": [
+    5,
+    31,
+    50
+  ],
+  "bridges": [5, 40],
+  "junctions": [
+    [0, "U", 42],
+    [4, "D", 66],
+    [5, "L", 80],
+    [10, "V", 34],
+    [11, "B", 54],
+    [19, "A", 24],
+    [23, "D", 60],
+    [27, "U", 56],
+    [31, "R", 68],
+    [32, "B", 64],
+    [36, "V", 24],
+    [40, "A", 30],
+    [49, "U", 66],
+    [50, "L", 76],
+    [53, "B", 70],
+    [56, "D", 44]
+  ]
+}

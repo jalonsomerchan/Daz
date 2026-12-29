@@ -1,0 +1,30 @@
+{
+  "title": "Templo solar",
+  "world": 5,
+  "arena": false,
+  "route": "ceutbdfgrstceublfgdrsfctubgdelgtfcbsruldtfebrguscdlctfugdbsr",
+  "legacySlots": [
+    7,
+    28,
+    48
+  ],
+  "bridges": [15, 32],
+  "junctions": [
+    [1, "V", 30],
+    [5, "U", 66],
+    [7, "L", 68],
+    [8, "B", 64],
+    [13, "D", 44],
+    [18, "A", 30],
+    [22, "A", 34],
+    [28, "R", 76],
+    [30, "U", 56],
+    [32, "B", 70],
+    [35, "D", 50],
+    [42, "V", 34],
+    [45, "U", 66],
+    [48, "L", 64],
+    [51, "B", 54],
+    [57, "D", 44]
+  ]
+}

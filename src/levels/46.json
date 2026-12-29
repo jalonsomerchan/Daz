@@ -1,0 +1,30 @@
+{
+  "title": "El reactor",
+  "world": 7,
+  "arena": false,
+  "route": "efuctsgrbdefctgsubrdletfsugbcduegflbstrcdtefsugbrcleufcstgdb",
+  "legacySlots": [
+    10,
+    28,
+    47
+  ],
+  "bridges": [6, 38],
+  "junctions": [
+    [0, "U", 50],
+    [6, "D", 42],
+    [10, "R", 76],
+    [11, "B", 54],
+    [14, "D", 66],
+    [20, "A", 24],
+    [25, "V", 30],
+    [28, "L", 64],
+    [31, "U", 60],
+    [36, "B", 64],
+    [37, "V", 24],
+    [43, "A", 30],
+    [47, "R", 72],
+    [50, "U", 42],
+    [54, "B", 70],
+    [58, "D", 66]
+  ]
+}

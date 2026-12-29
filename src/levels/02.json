@@ -1,0 +1,30 @@
+{
+  "title": "Salto del río",
+  "world": 0,
+  "arena": false,
+  "route": "sugtdfbcresbtufrdlcergdfstbuelgcrutfsdlesrbguctdfblsugcbdrft",
+  "legacySlots": [
+    5,
+    24,
+    46
+  ],
+  "bridges": [7, 31],
+  "junctions": [
+    [0, "A", 34],
+    [4, "U", 60],
+    [5, "L", 80],
+    [10, "V", 30],
+    [11, "B", 70],
+    [19, "U", 50],
+    [23, "D", 42],
+    [24, "R", 68],
+    [27, "A", 30],
+    [34, "B", 54],
+    [36, "D", 44],
+    [40, "V", 24],
+    [46, "L", 76],
+    [49, "U", 60],
+    [53, "B", 64],
+    [56, "D", 56]
+  ]
+}

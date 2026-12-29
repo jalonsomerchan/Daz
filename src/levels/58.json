@@ -1,0 +1,30 @@
+{
+  "title": "Sala del trono",
+  "world": 9,
+  "arena": false,
+  "route": "uctfgbsdrluctfsbgdrleftgsubcdrlctfugbsdrtfecugbrsdeuftcgsbdr",
+  "legacySlots": [
+    4,
+    27,
+    45
+  ],
+  "bridges": [18, 54],
+  "junctions": [
+    [0, "U", 42],
+    [4, "R", 76],
+    [6, "V", 34],
+    [9, "B", 64],
+    [14, "D", 44],
+    [20, "U", 48],
+    [25, "A", 34],
+    [27, "L", 64],
+    [31, "V", 24],
+    [32, "B", 70],
+    [37, "D", 50],
+    [43, "D", 42],
+    [45, "R", 72],
+    [50, "U", 66],
+    [52, "B", 54],
+    [58, "A", 30]
+  ]
+}

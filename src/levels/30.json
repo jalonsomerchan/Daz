@@ -1,0 +1,30 @@
+{
+  "title": "Duna roja",
+  "world": 5,
+  "arena": false,
+  "route": "rcrbtdugslrtbdgsulcferrtcbdugslrtfcgsbudcfrtsgudleefrcdtbgsu",
+  "legacySlots": [
+    4,
+    25,
+    45
+  ],
+  "bridges": [1, 41],
+  "junctions": [
+    [0, "A", 30],
+    [4, "R", 64],
+    [5, "V", 34],
+    [9, "B", 64],
+    [11, "D", 66],
+    [17, "U", 44],
+    [21, "D", 48],
+    [25, "L", 72],
+    [28, "A", 24],
+    [33, "V", 30],
+    [36, "B", 70],
+    [39, "A", 34],
+    [45, "R", 80],
+    [47, "U", 42],
+    [52, "B", 54],
+    [54, "D", 66]
+  ]
+}

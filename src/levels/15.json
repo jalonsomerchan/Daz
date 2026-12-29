@@ -1,0 +1,30 @@
+{
+  "title": "Pozo trece",
+  "world": 2,
+  "arena": false,
+  "route": "usustfbgcelltcbsurfdrglubctefsdctlfurgbdesltrgcbudldtsrugbcf",
+  "legacySlots": [
+    8,
+    24,
+    45
+  ],
+  "bridges": [10, 36],
+  "junctions": [
+    [1, "A", 30],
+    [5, "V", 34],
+    [8, "R", 68],
+    [9, "B", 64],
+    [13, "U", 60],
+    [18, "D", 56],
+    [22, "D", 50],
+    [24, "L", 76],
+    [30, "U", 42],
+    [35, "U", 66],
+    [38, "B", 70],
+    [42, "A", 34],
+    [45, "D", 48],
+    [46, "R", 64],
+    [52, "B", 54],
+    [57, "V", 30]
+  ]
+}

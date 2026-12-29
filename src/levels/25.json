@@ -1,0 +1,30 @@
+{
+  "title": "Paso del viento",
+  "world": 4,
+  "arena": false,
+  "route": "utcsbgfrdeusbtrlgcdfeusfrbgtdlsctubfgrldrfsceugdtblsutcfgrbd",
+  "legacySlots": [
+    8,
+    32,
+    53
+  ],
+  "bridges": [14, 55],
+  "junctions": [
+    [1, "A", 24],
+    [6, "U", 66],
+    [8, "R", 72],
+    [9, "B", 54],
+    [12, "V", 34],
+    [16, "D", 48],
+    [24, "U", 60],
+    [29, "U", 56],
+    [32, "L", 80],
+    [33, "B", 64],
+    [34, "D", 50],
+    [41, "A", 30],
+    [46, "V", 34],
+    [52, "B", 70],
+    [53, "R", 68],
+    [55, "D", 44]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "El rompeolas",
+  "world": 1,
+  "arena": false,
+  "route": "utggdcebrfrsgftbucdelgufrtscbdgdcresbtulgsbeftrduclusbctgdrf",
+  "legacySlots": [
+    10,
+    29,
+    51
+  ],
+  "bridges": [2, 49],
+  "junctions": [
+    [0, "U", 42],
+    [4, "D", 66],
+    [10, "V", 24],
+    [11, "R", 80],
+    [12, "B", 64],
+    [19, "A", 30],
+    [23, "A", 34],
+    [27, "D", 56],
+    [29, "L", 68],
+    [32, "B", 70],
+    [36, "U", 50],
+    [40, "V", 34],
+    [49, "U", 66],
+    [51, "R", 76],
+    [54, "B", 54],
+    [56, "D", 44]
+  ]
+}

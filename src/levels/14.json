@@ -1,0 +1,30 @@
+{
+  "title": "Cristal negro",
+  "world": 2,
+  "arena": false,
+  "route": "tuscbgedlfugltcrdfsbetbrdlcufglrtbsducfegtbfrucldstrugscbdfc",
+  "legacySlots": [
+    7,
+    23,
+    44
+  ],
+  "bridges": [14, 37],
+  "junctions": [
+    [0, "D", 60],
+    [4, "V", 30],
+    [7, "L", 80],
+    [8, "B", 54],
+    [10, "A", 34],
+    [19, "U", 42],
+    [23, "A", 30],
+    [24, "R", 68],
+    [27, "U", 44],
+    [36, "D", 48],
+    [37, "B", 64],
+    [40, "V", 30],
+    [44, "L", 76],
+    [49, "U", 56],
+    [51, "B", 70],
+    [56, "D", 50]
+  ]
+}

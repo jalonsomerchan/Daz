@@ -1,0 +1,30 @@
+{
+  "title": "Hora punta",
+  "world": 6,
+  "arena": false,
+  "route": "drtbgcsuferdtrsgfulbectgbrudsftrlblcugdsfrstbuegdcldrbtguscf",
+  "legacySlots": [
+    10,
+    31,
+    51
+  ],
+  "bridges": [4, 49],
+  "junctions": [
+    [1, "U", 66],
+    [6, "A", 34],
+    [10, "R", 72],
+    [11, "B", 64],
+    [12, "V", 24],
+    [16, "D", 60],
+    [24, "U", 56],
+    [29, "D", 50],
+    [31, "L", 80],
+    [34, "A", 30],
+    [35, "B", 70],
+    [41, "V", 34],
+    [46, "U", 44],
+    [51, "R", 68],
+    [54, "B", 54],
+    [55, "D", 48]
+  ]
+}

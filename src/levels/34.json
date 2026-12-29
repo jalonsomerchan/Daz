@@ -1,0 +1,30 @@
+{
+  "title": "La pirámide",
+  "world": 5,
+  "arena": false,
+  "route": "sfubgtcdlesuftcgbrdlfgutsbcrdetfugclbdsrgftecsulbdrustfgbdcr",
+  "legacySlots": [
+    8,
+    29,
+    49
+  ],
+  "bridges": [20, 54],
+  "junctions": [
+    [0, "U", 56],
+    [6, "D", 50],
+    [8, "R", 76],
+    [9, "B", 70],
+    [14, "U", 42],
+    [20, "A", 34],
+    [25, "V", 24],
+    [29, "L", 64],
+    [31, "D", 48],
+    [33, "B", 54],
+    [37, "V", 34],
+    [43, "D", 56],
+    [49, "R", 72],
+    [50, "U", 50],
+    [52, "B", 64],
+    [58, "A", 34]
+  ]
+}

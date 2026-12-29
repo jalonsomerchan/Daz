@@ -1,0 +1,30 @@
+{
+  "title": "El farallón",
+  "world": 1,
+  "arena": false,
+  "route": "gsutrdfcbefgruscbtdlsgfuctdbretbsdlrgufcefsgbudtrllftugrsbdc",
+  "legacySlots": [
+    4,
+    31,
+    53
+  ],
+  "bridges": [11, 48],
+  "junctions": [
+    [0, "D", 48],
+    [4, "R", 76],
+    [6, "U", 60],
+    [9, "B", 54],
+    [14, "D", 56],
+    [20, "U", 50],
+    [25, "V", 30],
+    [31, "A", 34],
+    [32, "L", 64],
+    [34, "B", 64],
+    [37, "U", 44],
+    [43, "D", 48],
+    [50, "A", 34],
+    [52, "B", 70],
+    [53, "R", 72],
+    [58, "V", 24]
+  ]
+}

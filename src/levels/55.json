@@ -1,0 +1,30 @@
+{
+  "title": "Engranajes",
+  "world": 9,
+  "arena": false,
+  "route": "tbrdfusgcetbfrucldgseftcrbsgudltgrfcubsdrctfsegbudltrbfdusgc",
+  "legacySlots": [
+    9,
+    24,
+    54
+  ],
+  "bridges": [7, 32],
+  "junctions": [
+    [1, "A", 30],
+    [6, "V", 34],
+    [9, "L", 72],
+    [10, "B", 64],
+    [12, "U", 66],
+    [16, "D", 44],
+    [24, "D", 48],
+    [25, "R", 80],
+    [29, "V", 24],
+    [34, "A", 30],
+    [36, "B", 70],
+    [41, "U", 50],
+    [46, "U", 42],
+    [53, "B", 54],
+    [54, "L", 68],
+    [55, "D", 66]
+  ]
+}

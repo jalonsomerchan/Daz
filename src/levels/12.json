@@ -1,0 +1,30 @@
+{
+  "title": "Boca de mina",
+  "world": 2,
+  "arena": false,
+  "route": "trcubdglfertuctbdfglertlubfcgdrrbcltusdgtsfrbulcedsbturcdgfl",
+  "legacySlots": [
+    5,
+    32,
+    54
+  ],
+  "bridges": [1, 30],
+  "junctions": [
+    [0, "V", 30],
+    [5, "D", 44],
+    [6, "L", 64],
+    [10, "B", 64],
+    [11, "D", 48],
+    [17, "A", 30],
+    [21, "U", 56],
+    [28, "U", 50],
+    [32, "R", 72],
+    [33, "A", 30],
+    [35, "B", 70],
+    [39, "D", 66],
+    [47, "U", 44],
+    [53, "B", 54],
+    [54, "V", 30],
+    [55, "L", 80]
+  ]
+}

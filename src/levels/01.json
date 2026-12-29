@@ -1,0 +1,30 @@
+{
+  "title": "Raíces profundas",
+  "world": 0,
+  "arena": false,
+  "route": "brtucsgfdlgtbsufrledbtrcslfgedsrgtbclufedrgustlfcbrebutdcsfg",
+  "legacySlots": [
+    4,
+    23,
+    45
+  ],
+  "bridges": [6, 47],
+  "junctions": [
+    [1, "V", 30],
+    [4, "R", 72],
+    [6, "D", 50],
+    [9, "B", 64],
+    [12, "U", 42],
+    [16, "D", 66],
+    [23, "L", 80],
+    [24, "A", 34],
+    [29, "V", 24],
+    [33, "B", 70],
+    [34, "U", 60],
+    [41, "D", 56],
+    [45, "R", 68],
+    [46, "A", 24],
+    [52, "B", 54],
+    [55, "U", 42]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Periferia",
+  "world": 6,
+  "arena": false,
+  "route": "rtbrusdgcfrtfrbgsudclertgsubfdtbrsdlugcfrsftbugcleelrtrucgsd",
+  "legacySlots": [
+    9,
+    30,
+    50
+  ],
+  "bridges": [12, 47],
+  "junctions": [
+    [0, "A", 24],
+    [5, "U", 60],
+    [9, "L", 64],
+    [10, "B", 54],
+    [11, "U", 56],
+    [17, "D", 50],
+    [21, "V", 30],
+    [28, "D", 66],
+    [30, "R", 72],
+    [33, "A", 24],
+    [34, "B", 64],
+    [39, "D", 48],
+    [47, "U", 60],
+    [50, "L", 80],
+    [53, "B", 70],
+    [54, "V", 24]
+  ]
+}

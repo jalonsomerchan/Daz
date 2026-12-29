@@ -1,0 +1,30 @@
+{
+  "title": "Niebla letal",
+  "world": 3,
+  "arena": false,
+  "route": "fusgtdbcelgfusdbctelgsbtuldfregcsfutbdlefgdtcebursrgctusdfbg",
+  "legacySlots": [
+    6,
+    30,
+    51
+  ],
+  "bridges": [9, 40],
+  "junctions": [
+    [0, "D", 60],
+    [6, "A", 34],
+    [7, "R", 76],
+    [11, "B", 64],
+    [14, "U", 50],
+    [20, "V", 30],
+    [25, "D", 66],
+    [30, "L", 64],
+    [31, "U", 44],
+    [37, "V", 30],
+    [38, "B", 70],
+    [43, "A", 34],
+    [50, "U", 56],
+    [51, "R", 72],
+    [54, "B", 54],
+    [58, "D", 50]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Filo blanco",
+  "world": 4,
+  "arena": false,
+  "route": "sgutdfcrebsufgrbctdlesfutgbcrdlfsbugetdrglcufstbrdluustgdcbf",
+  "legacySlots": [
+    10,
+    23,
+    55
+  ],
+  "bridges": [6, 27],
+  "junctions": [
+    [1, "U", 48],
+    [5, "U", 60],
+    [10, "R", 68],
+    [11, "B", 70],
+    [13, "A", 30],
+    [18, "D", 50],
+    [22, "V", 24],
+    [23, "L", 76],
+    [30, "D", 66],
+    [34, "B", 54],
+    [35, "D", 44],
+    [42, "V", 24],
+    [45, "A", 30],
+    [54, "B", 64],
+    [55, "R", 64],
+    [57, "U", 56]
+  ]
+}

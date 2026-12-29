@@ -1,0 +1,30 @@
+{
+  "title": "Cultivos",
+  "world": 7,
+  "arena": false,
+  "route": "gbtecsufdlgectusbfdrelctfrubgsdtebgurcsfluetgbfdrsrebgctusdf",
+  "legacySlots": [
+    7,
+    25,
+    44
+  ],
+  "bridges": [9, 36],
+  "junctions": [
+    [1, "V", 24],
+    [6, "A", 30],
+    [7, "L", 72],
+    [8, "B", 54],
+    [12, "D", 42],
+    [16, "U", 66],
+    [24, "U", 44],
+    [25, "R", 80],
+    [29, "D", 48],
+    [33, "B", 64],
+    [34, "D", 60],
+    [41, "U", 56],
+    [44, "L", 68],
+    [46, "A", 34],
+    [51, "B", 70],
+    [55, "V", 24]
+  ]
+}

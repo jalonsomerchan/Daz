@@ -1,0 +1,30 @@
+{
+  "title": "Bahía azul",
+  "world": 1,
+  "arena": false,
+  "route": "dgsbrtufcebgdlrustcegrbfstcuelsctflugdrbbedgcsurtflgbrdusftc",
+  "legacySlots": [
+    9,
+    28,
+    50
+  ],
+  "bridges": [7, 43],
+  "junctions": [
+    [1, "A", 24],
+    [6, "V", 30],
+    [9, "L", 72],
+    [10, "B", 54],
+    [12, "D", 60],
+    [16, "U", 56],
+    [24, "D", 50],
+    [28, "R", 80],
+    [29, "U", 42],
+    [34, "U", 66],
+    [38, "B", 64],
+    [41, "V", 30],
+    [46, "D", 48],
+    [50, "L", 68],
+    [53, "B", 70],
+    [55, "A", 24]
+  ]
+}

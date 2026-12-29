@@ -1,0 +1,30 @@
+{
+  "title": "Balsa verde",
+  "world": 3,
+  "arena": false,
+  "route": "ctdsbugrelctgsrudlfbgesftbuldcsfgbcrtueldgecsfubrtfugdbscftg",
+  "legacySlots": [
+    5,
+    29,
+    50
+  ],
+  "bridges": [6, 31],
+  "junctions": [
+    [1, "U", 50],
+    [5, "V", 30],
+    [6, "L", 68],
+    [10, "B", 54],
+    [13, "D", 66],
+    [18, "A", 24],
+    [22, "D", 48],
+    [29, "R", 76],
+    [30, "A", 34],
+    [35, "U", 56],
+    [36, "B", 64],
+    [42, "V", 30],
+    [45, "U", 42],
+    [50, "L", 64],
+    [53, "B", 70],
+    [57, "D", 66]
+  ]
+}

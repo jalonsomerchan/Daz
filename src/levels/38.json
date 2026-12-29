@@ -1,0 +1,30 @@
+{
+  "title": "Techos de neón",
+  "world": 6,
+  "arena": false,
+  "route": "susbtfgrcdslufbrgtdcesrutlbgfdsrfgbucdtelfsutrcgbdelusrbgftd",
+  "legacySlots": [
+    3,
+    32,
+    52
+  ],
+  "bridges": [15, 45],
+  "junctions": [
+    [0, "U", 50],
+    [3, "L", 80],
+    [4, "A", 24],
+    [8, "B", 70],
+    [10, "U", 66],
+    [19, "D", 44],
+    [23, "V", 24],
+    [27, "A", 30],
+    [32, "R", 68],
+    [36, "D", 56],
+    [37, "B", 54],
+    [40, "U", 50],
+    [49, "D", 42],
+    [51, "B", 64],
+    [52, "L", 76],
+    [56, "V", 34]
+  ]
+}

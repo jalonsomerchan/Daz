@@ -1,0 +1,30 @@
+{
+  "title": "Charca ácida",
+  "world": 3,
+  "arena": false,
+  "route": "ggstbdrfcubgdsltfcursbegtfurcdglgbcutsdfrgtlesudcblgebrutsdc",
+  "legacySlots": [
+    3,
+    27,
+    48
+  ],
+  "bridges": [6, 39],
+  "junctions": [
+    [1, "D", 48],
+    [3, "L", 72],
+    [6, "U", 60],
+    [8, "B", 64],
+    [12, "A", 24],
+    [16, "V", 30],
+    [24, "V", 34],
+    [27, "R", 80],
+    [29, "U", 66],
+    [34, "D", 44],
+    [35, "B", 70],
+    [41, "D", 48],
+    [46, "A", 24],
+    [48, "L", 68],
+    [51, "B", 54],
+    [55, "U", 56]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Corazón de magma",
+  "world": 8,
+  "arena": false,
+  "route": "ufsdgbrtceufsgdtbcrlfsugctdbrelsfugtbdcrgsufetbdlclfudgstrbc",
+  "legacySlots": [
+    7,
+    22,
+    52
+  ],
+  "bridges": [17, 38],
+  "junctions": [
+    [0, "D", 48],
+    [6, "U", 60],
+    [7, "L", 76],
+    [8, "B", 70],
+    [14, "V", 30],
+    [20, "D", 50],
+    [22, "R", 64],
+    [25, "U", 42],
+    [31, "A", 30],
+    [34, "B", 54],
+    [37, "A", 34],
+    [43, "V", 24],
+    [50, "U", 60],
+    [51, "B", 64],
+    [52, "L", 72],
+    [58, "D", 56]
+  ]
+}

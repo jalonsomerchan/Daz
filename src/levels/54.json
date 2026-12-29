@@ -1,0 +1,30 @@
+{
+  "title": "La muralla",
+  "world": 9,
+  "arena": false,
+  "route": "rctfbsugdertcfbsudglertcgbudsftrcfegbsudlcrtfsubgdlrctufgbds",
+  "legacySlots": [
+    8,
+    23,
+    53
+  ],
+  "bridges": [12, 41],
+  "junctions": [
+    [0, "U", 66],
+    [5, "D", 44],
+    [8, "R", 64],
+    [9, "B", 54],
+    [11, "V", 34],
+    [17, "U", 60],
+    [21, "A", 30],
+    [23, "L", 72],
+    [28, "D", 50],
+    [33, "A", 24],
+    [35, "B", 64],
+    [39, "D", 66],
+    [47, "U", 44],
+    [52, "B", 70],
+    [53, "R", 80],
+    [54, "V", 24]
+  ]
+}

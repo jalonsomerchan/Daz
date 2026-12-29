@@ -1,0 +1,30 @@
+{
+  "title": "Sala de pruebas",
+  "world": 7,
+  "arena": false,
+  "route": "ubetgscfrduebtsfgdclrtgceusfbdlbftcersugbdteugscfrleutgbscdf",
+  "legacySlots": [
+    9,
+    27,
+    46
+  ],
+  "bridges": [7, 48],
+  "junctions": [
+    [1, "V", 34],
+    [5, "D", 44],
+    [9, "L", 68],
+    [10, "B", 70],
+    [13, "U", 48],
+    [18, "A", 34],
+    [22, "D", 56],
+    [27, "R", 76],
+    [30, "U", 50],
+    [35, "V", 34],
+    [36, "B", 54],
+    [42, "D", 66],
+    [45, "A", 30],
+    [46, "L", 64],
+    [53, "B", 64],
+    [57, "U", 48]
+  ]
+}

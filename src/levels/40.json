@@ -1,0 +1,30 @@
+{
+  "title": "La antena",
+  "world": 6,
+  "arena": false,
+  "route": "ftugrsbcdefcugtsbrdlstugfcldberftglubcdsegrufbstcdlfstugrcbd",
+  "legacySlots": [
+    5,
+    23,
+    54
+  ],
+  "bridges": [3, 41],
+  "junctions": [
+    [0, "U", 44],
+    [5, "L", 76],
+    [6, "U", 48],
+    [10, "B", 64],
+    [14, "D", 60],
+    [20, "V", 30],
+    [23, "R", 64],
+    [25, "A", 34],
+    [31, "D", 42],
+    [37, "A", 30],
+    [38, "B", 70],
+    [43, "V", 34],
+    [50, "D", 48],
+    [53, "B", 54],
+    [54, "L", 72],
+    [58, "U", 60]
+  ]
+}

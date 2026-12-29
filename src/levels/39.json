@@ -1,0 +1,30 @@
+{
+  "title": "Torre de radio",
+  "world": 6,
+  "arena": false,
+  "route": "uctgbsdfreurctfgbsdlleubtgscfrdstrgulfbctdefrubsgclustgcbdrf",
+  "legacySlots": [
+    4,
+    22,
+    53
+  ],
+  "bridges": [19, 43],
+  "junctions": [
+    [1, "A", 24],
+    [4, "R", 68],
+    [5, "U", 56],
+    [9, "B", 54],
+    [13, "D", 50],
+    [18, "U", 42],
+    [22, "V", 30],
+    [23, "L", 76],
+    [30, "D", 44],
+    [35, "V", 24],
+    [37, "B", 64],
+    [42, "U", 60],
+    [45, "A", 34],
+    [52, "B", 70],
+    [53, "R", 64],
+    [57, "D", 50]
+  ]
+}

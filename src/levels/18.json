@@ -1,0 +1,30 @@
+{
+  "title": "El manglar",
+  "world": 3,
+  "arena": false,
+  "route": "brgsctugfdgbtuslcfdregsgbtdulcgfdtsbruclsebgtufdrclebscurdtg",
+  "legacySlots": [
+    10,
+    26,
+    47
+  ],
+  "bridges": [7, 48],
+  "junctions": [
+    [0, "A", 24],
+    [5, "D", 50],
+    [10, "R", 64],
+    [11, "V", 34],
+    [12, "B", 54],
+    [17, "U", 66],
+    [21, "U", 44],
+    [26, "L", 72],
+    [28, "D", 48],
+    [33, "A", 24],
+    [34, "B", 64],
+    [39, "V", 30],
+    [47, "D", 50],
+    [48, "R", 80],
+    [54, "U", 42],
+    [55, "B", 70]
+  ]
+}

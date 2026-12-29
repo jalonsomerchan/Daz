@@ -1,0 +1,30 @@
+{
+  "title": "Playa coral",
+  "world": 1,
+  "arena": false,
+  "route": "rbdsugtelcdrbsgufcetgctrbdflsuelgubcsrtddrgfcstuelfrudsgbfct",
+  "legacySlots": [
+    8,
+    27,
+    49
+  ],
+  "bridges": [31, 50],
+  "junctions": [
+    [0, "D", 60],
+    [5, "V", 24],
+    [8, "R", 64],
+    [9, "B", 70],
+    [11, "U", 50],
+    [17, "A", 34],
+    [21, "U", 66],
+    [27, "L", 72],
+    [28, "D", 44],
+    [33, "A", 34],
+    [37, "B", 54],
+    [39, "V", 24],
+    [47, "D", 56],
+    [49, "R", 80],
+    [52, "B", 64],
+    [54, "U", 50]
+  ]
+}

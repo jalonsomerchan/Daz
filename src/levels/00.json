@@ -1,0 +1,30 @@
+{
+  "title": "Senda esmeralda",
+  "world": 0,
+  "arena": false,
+  "route": "rbrsctudfgbtrcsugeldgrbfrctlsdscbfgtruelcrbgfrtledbrtfscudel",
+  "legacySlots": [
+    3,
+    22,
+    44
+  ],
+  "bridges": [12, 39],
+  "junctions": [
+    [0, "U", 42],
+    [3, "L", 64],
+    [5, "A", 30],
+    [8, "B", 54],
+    [11, "D", 44],
+    [17, "V", 24],
+    [21, "D", 60],
+    [22, "R", 72],
+    [28, "U", 56],
+    [32, "B", 64],
+    [33, "A", 24],
+    [39, "V", 30],
+    [44, "L", 80],
+    [47, "D", 66],
+    [51, "B", 70],
+    [54, "U", 44]
+  ]
+}

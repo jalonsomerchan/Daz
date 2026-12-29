@@ -1,0 +1,30 @@
+{
+  "title": "Arcos de arena",
+  "world": 5,
+  "arena": false,
+  "route": "tcbdugfsrectubfdlsrgectbsgfurldcrubsgtfdlsrftegbudclcbtusgrdf",
+  "legacySlots": [
+    6,
+    27,
+    47
+  ],
+  "bridges": [25, 51],
+  "junctions": [
+    [0, "D", 44],
+    [4, "U", 48],
+    [6, "R", 80],
+    [10, "A", 34],
+    [11, "B", 54],
+    [19, "V", 24],
+    [23, "U", 50],
+    [27, "D", 42],
+    [28, "L", 68],
+    [36, "V", 24],
+    [38, "B", 64],
+    [40, "U", 44],
+    [47, "R", 76],
+    [49, "A", 34],
+    [54, "B", 70],
+    [56, "D", 60]
+  ]
+}

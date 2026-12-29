@@ -1,0 +1,30 @@
+{
+  "title": "Fundición",
+  "world": 9,
+  "arena": false,
+  "route": "cfdtrubgsectfdgubslretrfucbgdscfltbrugdstcfseugbrdlcfudtrgbs",
+  "legacySlots": [
+    10,
+    25,
+    55
+  ],
+  "bridges": [0, 41],
+  "junctions": [
+    [0, "V", 34],
+    [4, "D", 56],
+    [10, "U", 50],
+    [11, "R", 80],
+    [12, "B", 70],
+    [19, "A", 34],
+    [23, "D", 66],
+    [25, "L", 68],
+    [27, "U", 44],
+    [36, "A", 34],
+    [37, "B", 54],
+    [40, "D", 60],
+    [49, "U", 56],
+    [54, "B", 64],
+    [55, "R", 76],
+    [56, "V", 34]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Islas flotantes",
+  "world": 3,
+  "arena": false,
+  "route": "bgucstdflrsgbucdfertlgbgsdurctsgfblcutedgbrstefucdegbgsutdcf",
+  "legacySlots": [
+    4,
+    28,
+    49
+  ],
+  "bridges": [20, 58],
+  "junctions": [
+    [0, "V", 34],
+    [4, "A", 24],
+    [5, "R", 80],
+    [9, "B", 70],
+    [10, "D", 48],
+    [19, "U", 60],
+    [23, "U", 56],
+    [27, "A", 30],
+    [28, "L", 68],
+    [35, "B", 54],
+    [36, "U", 42],
+    [40, "D", 66],
+    [49, "V", 30],
+    [50, "R", 76],
+    [52, "B", 64],
+    [56, "D", 48]
+  ]
+}
