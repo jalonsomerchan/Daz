@@ -55,6 +55,13 @@ try {
                 scene.hit(m, 2);
               }
             } else {
+              const ids = new Set(scene.mobs.map((m) => m.type));
+              if (
+                ids.size < 12 ||
+                !scene.mobs.some((m) => m.s.texture.key === "land") ||
+                !scene.mobs.some((m) => m.s.texture.key === "air")
+              )
+                reject(Error("reparto " + id));
               const portal = scene.items.find((i) => i.type === 15).s;
               scene.p.setPosition(portal.x, portal.y - 22);
             }

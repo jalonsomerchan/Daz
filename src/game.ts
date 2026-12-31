@@ -1,11 +1,19 @@
-import { loadScenery, Scenery, type Role } from "./scenery";
+import { atmosphere, loadScenery, Scenery, type Role } from "./scenery";
 import { displaySize, view, verticalOffset } from "./display";
 import { Hazards } from "./hazards";
 import { Sparks } from "./effects";
 import Phaser from "phaser";
 import { levels, terrain, tile as T } from "./maps";
 import { MotionState, gravity } from "./movement";
-import { bots } from "./enemies";
+import {
+  bots,
+  brain,
+  advance,
+  encounter,
+  patrolBounds,
+  type Brain,
+  type Bounds,
+} from "./enemies";
 import { pattern } from "./bosses";
 import { save, useStore, type Run } from "./store";
 import { weapons, volley, cycle, consume } from "./weapons";
@@ -23,11 +31,14 @@ type Bot = {
   next: number;
   hit: number;
   boss: boolean;
+  ai: Brain;
+  bounds: Bounds;
 };
 type Shot = {
   s: Phaser.GameObjects.Rectangle;
   vx: number;
   vy: number;
+  gravity: number;
   id: number;
   end: number;
   hits: Set<Bot>;
@@ -66,7 +77,7 @@ export function launch(
     max = [9, 6, 3][diff];
   class Game extends Phaser.Scene {
     hazards = new Hazards();
-    scenery = new Scenery(this, r.id);
+    scenery!: Scenery;
     rock!: Phaser.Tilemaps.TilemapLayer;
     sparks = new Sparks();
 
@@ -91,19 +102,22 @@ export function launch(
       loadScenery(this.load, w);
       this.load.image("bg", "/bg" + w + ".png");
       this.load.image("ground", "/ground" + w + ".png");
-      for (const key of ["hero", "items", "robots"])
+      for (const key of ["hero", "items", "robots", "air", "land"])
         this.load.spritesheet(key, "/" + key + ".png", {
           frameWidth: 64,
           frameHeight: 64,
         });
     }
     create() {
+      this.scenery = new Scenery(this, r.id);
+      this.cameras.main.setBackgroundColor(atmosphere[w].color);
       this.bg = this.add
         .tileSprite(screen.left, screen.top - 12, view.width, view.height, "bg")
         .setScale(1, 1.1)
         .setOrigin(0)
         .setScrollFactor(0)
-        .setDepth(-3);
+        .setDepth(-3)
+        .setAlpha(atmosphere[w].opacity);
       const data = Array.from({ length: height }, () =>
         Array<number>(width / T).fill(-1),
       );
@@ -155,7 +169,7 @@ export function launch(
         const def = bots[type],
           hp = boss ? 36 + w * 5 : def.hp + diff - 1;
         const s = this.add
-          .sprite(x, y, "robots", def.frame)
+          .sprite(x, y, def.sheet, def.frame)
           .setDisplaySize(boss ? 82 : 36, boss ? 82 : 36)
           .setDepth(4);
         this.mobs.push({
@@ -168,6 +182,8 @@ export function launch(
           freeze: 0,
           next: 0,
           boss,
+          ai: brain(x + y + type * 93),
+          bounds: { range: 0, rise: 0 },
           hit: 0,
         });
       };
@@ -250,8 +266,14 @@ export function launch(
         if (k === "g" || k === "f" || (w > 3 && index % 6 === 2))
           item(mid, top, 5, 26);
         if (len >= 8 || j % 2 === 0) {
-          const type = index % 9 === 0 ? 6 + w : (index + w + r.id) % 6;
-          spawn(mid + 15, top - (type === 1 ? 80 : 19), type);
+          const type = encounter(
+            w,
+            r.id % 6,
+            index,
+            sector,
+            ["t", "b", "e"].includes(k),
+          );
+          spawn(mid + 15, top - 19, type);
         }
         for (let a = 2; a < len - 1; a += 3)
           item((x + a) * T, top - 36 - 14 * Math.sin(a), 0, 16);
@@ -261,8 +283,21 @@ export function launch(
           floor(rect.x, rect.y, rect.w, rect.depth, "gallery");
         for (const prop of room.props)
           item(prop.x * T, prop.y * T, prop.type, prop.size);
-        for (const bot of room.enemies)
-          spawn(bot.x * T, bot.y * T - (bot.type === 1 ? 80 : 19), bot.type);
+        room.enemies.forEach((bot, i) => {
+          const type =
+            room.sector === 0 && r.id === 0
+              ? i === 0
+                ? 16
+                : 24
+              : encounter(
+                  w,
+                  r.id % 6,
+                  room.sector * 3 + i + 1,
+                  room.sector,
+                  bot.type === 5,
+                );
+          spawn(bot.x * T, bot.y * T - 19, type);
+        });
         for (const sign of room.signs)
           this.add
             .sprite(sign.x * T, sign.y * T, "items", 14)
@@ -275,13 +310,21 @@ export function launch(
           floor(x, y, w, 1, "bridge");
           const mid = (x + w / 2) * T;
           if (i === Math.floor(platforms.length / 2)) item(mid, y * T, 2, 25);
-          else if (i % 5 === 3) spawn(mid, y * T - 22, 5);
+          else if (i % 5 === 3)
+            spawn(mid, y * T - 19, [5, 28, 21, 31][(i + r.id) % 4]);
           else if (i % 5 === 4) item(mid, y * T, 3, 23);
           else
             for (let j = -1; j <= 1; j++) item(mid + j * 22, y * T - 15, 0, 16);
         });
       }
       layer.setCollisionBetween(1, 12);
+      for (const m of this.mobs) {
+        if (m.boss) continue;
+        m.bounds = patrolBounds(m.x, m.y, (x, y) =>
+          layer.hasTileAt(Math.floor(x / T), Math.floor(y / T)),
+        );
+        m.s.y = m.y - Math.min(bots[m.type].altitude, m.bounds.rise);
+      }
       this.physics.world.setBounds(0, 0, width, height * T);
       this.p = this.physics.add
         .sprite(0, 0, "hero")
@@ -363,7 +406,14 @@ export function launch(
       fx(win ? 420 : 210, win ? 1100 : 45, 0.55);
       this.time.delayedCall(800, () => done(win));
     }
-    shoot(x: number, y: number, vx: number, vy: number, id: number) {
+    shoot(
+      x: number,
+      y: number,
+      vx: number,
+      vy: number,
+      id: number,
+      gravity = 0,
+    ) {
       const color = weapons[id]?.color ?? 0xff452c;
       let b = this.shots.find((q) => !q.s.active);
       if (!b) {
@@ -373,11 +423,18 @@ export function launch(
           vy,
           id,
           end: 0,
+          gravity,
           hits: new Set(),
         };
         this.shots.push(b);
       }
-      Object.assign(b, { vx, vy, id, end: this.t + (id === 3 ? 2200 : 1400) });
+      Object.assign(b, {
+        vx,
+        vy,
+        id,
+        gravity,
+        end: this.t + (id === 3 ? 2200 : 1400),
+      });
       b.hits.clear();
       b.s
         .setPosition(x, y)
@@ -630,28 +687,50 @@ export function launch(
               );
             }
           }
-        } else if (m.freeze < t) {
-          s.setPosition(m.x + d.x(t / 1000), m.y + d.y(t / 1000)).setTint(
-            0xffffff,
-          );
-          if (d.fire && t > m.next) {
-            if (m.next) {
-              const angle = Math.atan2(p.y - s.y, p.x - s.x);
+          s.setFlipX(p.x > s.x).setAngle(Math.sin(t / 130) * 4);
+        } else if (m.freeze <= t) {
+          const ai = m.ai;
+          advance(ai, m.type, dt * 1000, p.x - m.x, p.y - m.y, m.bounds);
+          s.setPosition(m.x + ai.x, m.y - ai.y)
+            .setFlipX(p.x > s.x)
+            .setAngle(ai.angle)
+            .setTint(ai.warning ? 0xff8a54 : 0xffffff);
+          if (d.sheet !== "robots") s.setFrame(d.frame + ai.pose);
+          if (ai.shoot) {
+            const dx = p.x - s.x,
+              dy = p.y - s.y;
+            if (d.move === "mortar") {
+              const flight = 0.95,
+                g = 660;
               this.shoot(
                 s.x,
                 s.y,
-                Math.cos(angle) * 155,
-                Math.sin(angle) * 155,
+                dx / flight,
+                dy / flight - (g * flight) / 2,
                 -1,
+                g,
               );
+            } else {
+              const angle = Math.atan2(dy, dx);
+              const fan =
+                d.move === "orbit"
+                  ? [-0.19, 0.19]
+                  : d.move === "drift"
+                    ? [-0.38, 0, 0.38]
+                    : [0];
+              const speed = d.move === "strafe" ? 200 : 155;
+              for (const offset of fan)
+                this.shoot(
+                  s.x,
+                  s.y,
+                  Math.cos(angle + offset) * speed,
+                  Math.sin(angle + offset) * speed,
+                  -1,
+                );
             }
-            m.next = t + d.fire;
           }
-          if (m.next - t < 300 && m.next > t) s.setTint(0xff7733);
         }
-        s.setFlipX(p.x > s.x)
-          .setAngle(m.freeze > t ? 0 : Math.sin(t / 130) * 4)
-          .setAlpha(m.hit > t ? 0.4 : 1);
+        s.setAlpha(m.hit > t ? 0.4 : 1);
         if (Math.hypot(s.x - p.x, s.y - p.y) < (m.boss ? 52 : 32)) {
           if (!m.boss && v.y > 80 && p.y < s.y - 13) {
             this.hit(m, 4);
@@ -669,6 +748,7 @@ export function launch(
           kill();
           continue;
         }
+        q.vy += q.gravity * dt;
         s.x += q.vx * dt;
         s.y += q.vy * dt;
         const kind = weapons[q.id]?.kind;

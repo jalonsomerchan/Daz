@@ -2,6 +2,21 @@ import type Phaser from "phaser";
 import { tile as T } from "./maps";
 import { view } from "./display";
 
+// A cool atmospheric veil separates distant scenery from the collision plane.
+// Bright skies need more attenuation than mines or indoor scenes.
+export const atmosphere = [
+  { color: 0x0c344a, opacity: 0.73, rim: 0xffe780 },
+  { color: 0x183e67, opacity: 0.71, rim: 0xffedb2 },
+  { color: 0x161b38, opacity: 0.84, rim: 0xffc777 },
+  { color: 0x112341, opacity: 0.62, rim: 0xc2fa70 },
+  { color: 0x22436a, opacity: 0.65, rim: 0xf2ffff },
+  { color: 0x43304f, opacity: 0.71, rim: 0xffe197 },
+  { color: 0x182444, opacity: 0.75, rim: 0x91ffff },
+  { color: 0x132744, opacity: 0.74, rim: 0xa9fff5 },
+  { color: 0x291937, opacity: 0.74, rim: 0xffba57 },
+  { color: 0x181831, opacity: 0.78, rim: 0xffde80 },
+];
+
 export function loadScenery(load: Phaser.Loader.LoaderPlugin, world: number) {
   const sheet = (key: string, frameWidth: number, frameHeight: number) => {
     load.spritesheet(key, `/art/${world}/${key}.png`, {
@@ -160,11 +175,13 @@ export class Scenery {
   private strips = new Map<number, Piece[]>();
   private pool: Phaser.GameObjects.Image[] = [];
   private last = "";
+  private rims: Phaser.GameObjects.Graphics;
   private scene: Phaser.Scene;
   private id: number;
   constructor(scene: Phaser.Scene, id: number) {
     this.scene = scene;
     this.id = id;
+    this.rims = scene.add.graphics().setDepth(0.4);
   }
   add = (piece: Piece) => {
     const strip = Math.floor(piece.x / view.width);
@@ -182,6 +199,8 @@ export class Scenery {
     if (key === this.last) return;
     this.last = key;
     let used = 0;
+    const edge = this.rims.clear();
+    const rim = atmosphere[Math.floor(this.id / 6)].rim;
     for (let i = col - 1; i <= col + 2; i++) {
       for (const p of this.strips.get(i) ?? []) {
         if (
@@ -189,6 +208,10 @@ export class Scenery {
           p.y > (row + 3) * view.height
         )
           continue;
+        if (p.key === "terrain" && p.frame < 3) {
+          edge.fillStyle(0x0e1224, 0.93).fillRect(p.x, p.y - 1.5, p.width, 2);
+          edge.fillStyle(rim, 0.83).fillRect(p.x, p.y + 0.5, p.width, 1);
+        }
         const image = (this.pool[used] ??= this.scene.add
           .image(0, 0, p.key, p.frame)
           .setOrigin(0));

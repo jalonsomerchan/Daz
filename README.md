@@ -27,6 +27,10 @@ Suelta el salto para acortarlo. Salta sobre los robots o gira para romper cajas 
 
 En el mapa de campaña, pulsa 15 veces seguidas una misma etapa bloqueada para abrirla. La siguiente pulsación inicia la etapa. Al seleccionar otra etapa o cambiar de mundo, el contador vuelve a cero. El desbloqueo se guarda en este navegador. Superar una etapa abierta así da acceso a la siguiente sin dar por completadas las anteriores. El contrarreloj sigue reservado a las etapas superadas.
 
+Algunos robots cambian a naranja justo antes de atacar. El rinoceronte fija el destino al preparar la carga. Si te apartas después, no corregirá la trayectoria. El mortero dispara en parábola y el caracol retrocede después de disparar.
+
+[Encuentro en el bosque](docs/bosque.png) · [Comparativa de los diez mundos](docs/contraste.png)
+
 ## Edición
 
 - Cada archivo de `src/levels` define una etapa. Los índices empiezan en cero. Cada sexto archivo es una arena. El campo `legacySlots` conserva la numeración de los objetos de las partidas anteriores.
@@ -36,7 +40,7 @@ En el mapa de campaña, pulsa 15 veces seguidas una misma etapa bloqueada para a
 - Los sectores r, b, s, c, t, u, d, f, g, e, l y a corresponden a carrera, bifurcación, muelle, combate, túnel, ascenso, descenso, precisión, trampas, galería, ascensor y recta.
 - Los JSON de `src/worlds` se relacionan por índice con bg y ground de `public`. Daz y los robots usan atlas de 4 × 4 con celdas de 64 px. Cada carpeta de `public/art` contiene las texturas de terreno, columnas, plataformas y objetos de un mundo. `src/scenery.ts` coloca estas piezas sobre la geometría de colisión y reutiliza imágenes cerca de la cámara. [Vista de los diez mundos](docs/materiales.png).
 - `src/weapons.ts` configura daño, intervalo en milisegundos, capacidad, color y comportamiento. La munición básica tiene capacidad cero y uso ilimitado. El motor de proyectiles está en `src/game.ts`.
-- El catálogo de enemigos y sus movimientos están en `src/enemies.ts`, las trayectorias y fases de los jefes en `src/bosses.ts` y los peligros en `src/hazards.ts`.
+- Los atlas `public/land.png` y `public/air.png` contienen ocho modelos de dos fotogramas cada uno. En `src/enemies.ts`, `encounter` elige enemigos según el mundo y el espacio disponible, `advance` gobierna los ataques y `patrolBounds` comprueba suelos, paredes y techos. Las trayectorias de los jefes se configuran en `src/bosses.ts` y los peligros en `src/hazards.ts`.
 
 ## Pruebas y publicación
 
@@ -47,4 +51,4 @@ En el mapa de campaña, pulsa 15 veces seguidas una misma etapa bloqueada para a
 
 ## Límites de esta versión
 
-Los recorridos combinan sectores compartidos. Falta validar la campaña completa con jugadores y ajustar la duración, los saltos y la dificultad. Las animaciones de enemigos y jefes reutilizan un fotograma por modelo con movimiento, destellos y efectos. Los peligros y la decoración representan parcialmente los temas previstos. La versión incluye efectos de sonido sin pista musical. Pendientes las pruebas en Steam Deck, mandos físicos y móviles reales.
+Los recorridos combinan sectores compartidos. Falta validar la campaña completa con jugadores y ajustar la duración, los saltos y la dificultad. Los robots del atlas original y los jefes reutilizan un fotograma por modelo con movimiento, destellos y efectos. Los peligros y la decoración representan parcialmente los temas previstos. La versión incluye efectos de sonido sin pista musical. Pendientes las pruebas en Steam Deck, mandos físicos y móviles reales.
